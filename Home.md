@@ -1,1 +1,3 @@
-Welcome to the wach wiki!
+Wiki de WACH.
+
+Tout les pages sont sur la droite.
