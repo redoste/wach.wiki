@@ -1,6 +1,6 @@
 # Instatlation
 
-Nous allons détailler l'instatlation ici pour firefox. La compatiblité avec les autres navigatuer n'est pas encore vérifiée.
+Nous allons détailler l'instatlation ici pour firefox. La compatiblité avec les autres navigateur n'est pas encore vérifiée.
 ***
 
 1. Rendez-vous sur [http://jubcsc.github.io/wach](http://jubcsc.github.io/wach). Vous pouvez selectionner deux mode d'instalation.
