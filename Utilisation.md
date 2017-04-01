@@ -13,7 +13,7 @@ A partir de la vous pouvez:
 * Appuyer sur S (=Show) pour afficher les reponse
 * Appuyer sur E (=Edit) pour modifier les reponse :warning: Cliquez sur save pour savegarder!
 * Appuyer sur T (=TextEdit) pour passer en TextEdit
-* Appuyer sur T (=ImageEdit) pour passer en ImageEdit
+* Appuyer sur I (=ImageEdit) pour passer en ImageEdit
 
 ## Le mode text edit
 
