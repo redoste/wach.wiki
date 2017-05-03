@@ -8,7 +8,7 @@ Pour charger WACH dans la page actulle cliquer sur le favoris. Celui-ci se déch
 
 Pour l'utiliser, appuyer sur le petit 2 en haut a droite de votre clavier: vous passez en mode wait. En mode wait un petit texte vous indique en bas de l'écran la version de wach et le type de jeu.
 
-A partir de la vous pouvez:
+A partir de là vous pouvez:
 
 * Appuyer sur S (=Show) pour afficher les reponses
 * Appuyer sur E (=Edit) pour modifier les reponses :warning: Cliquer sur save pour savegarder!
