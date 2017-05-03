@@ -1,4 +1,4 @@
-# Instatlation
+# Installation
 
 Nous allons détailler l'instatlation ici pour firefox. La compatiblité avec les autres navigateur n'est pas encore vérifiée.
 ***
