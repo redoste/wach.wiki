@@ -5,7 +5,7 @@ Nous allons détailler l'installation ici pour firefox. La compatiblité avec le
 
 1. Rendez-vous sur [http://jubcsc.github.io/wach](http://jubcsc.github.io/wach). Vous pouvez selectionner deux modes d'installation.
 
-1.1  **Le mode branche**: va selectionner la dernière version d'une branche qui sont les suivante: 
+1.1  **Le mode branche**: va selectionner la dernière version d'une branche qui sont les suivantes: 
 * *Master*: version stable
 * *Beta*: version beta/instable
 * *Nightly*: contient les toutes dernières modifications et donc très instable.
