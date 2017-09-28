@@ -3,7 +3,7 @@
 Nous allons détailler l'installation ici pour firefox. La compatiblité avec les autres navigateurs n'est pas encore vérifiée.
 ***
 
-1. Rendez-vous sur [http://jubcsc.github.io/wach](http://jubcsc.github.io/wach). Vous pouvez selectionner deux modes d'installation.
+1. Rendez-vous sur [http://redoste.github.io/wach](http://redoste.github.io/wach). Vous pouvez selectionner deux modes d'installation.
 
 1.1  **Le mode branche**: va selectionner la dernière version d'une branche qui sont les suivantes: 
 * *Master*: version stable
